@@ -6,5 +6,5 @@
 Finish MVP:
 - [X] See current location
 - [ ] Navigation from point predefined A to B (coordinates)
-- [ ] Render all routes on the map
+- [X] Render all routes on the map
 - [ ] Maybe implement some v1 features
